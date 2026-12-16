@@ -1,0 +1,5 @@
+/* サイトの中に置いたフォント(外から読み込まない)。site/fonts.py が作る。ライセンスは OFL-*.txt(SIL Open Font License 1.1) */
+@font-face{font-family:"Zen Maru Gothic";font-style:normal;font-weight:700;font-display:swap;src:url("zen-maru-700.woff2") format("woff2")}
+@font-face{font-family:"Zen Maru Gothic";font-style:normal;font-weight:900;font-display:swap;src:url("zen-maru-900.woff2") format("woff2")}
+@font-face{font-family:"Zen Kaku Gothic New";font-style:normal;font-weight:400;font-display:swap;src:url("zen-kaku-400.woff2") format("woff2")}
+@font-face{font-family:"Zen Kaku Gothic New";font-style:normal;font-weight:700;font-display:swap;src:url("zen-kaku-700.woff2") format("woff2")}
